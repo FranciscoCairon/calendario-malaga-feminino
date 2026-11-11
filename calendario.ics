@@ -101,13 +101,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malagacfs.a.d.-j7@rfaf.local
 DTSTAMP:20260827T000000Z
-DTSTART;TZID=Europe/Madrid:20261115T120000
-DTEND;TZID=Europe/Madrid:20261115T140000
+DTSTART;TZID=Europe/Madrid:20261114T160000
+DTEND;TZID=Europe/Madrid:20261114T180000
 SUMMARY:MALAGA CF S.A.D. vs SAN ROQUE BALOMPIE
 DESCRIPTION:Partido de 1a Andaluza Femenina Cadete, Grupo Unico
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Hoy hay partido: comprueba la hora real antes de salir (el evento esta puesto a las 12:00 por defecto).
+DESCRIPTION:Partido en unas horas.
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
