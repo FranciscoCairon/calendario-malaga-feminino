@@ -127,13 +127,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:malagacfs.a.d.-j9@rfaf.local
 DTSTAMP:20260827T000000Z
-DTSTART;TZID=Europe/Madrid:20261129T120000
-DTEND;TZID=Europe/Madrid:20261129T140000
+DTSTART;TZID=Europe/Madrid:20261129T123000
+DTEND;TZID=Europe/Madrid:20261129T143000
 SUMMARY:MALAGA CF S.A.D. vs CORDOBA C.F.
 DESCRIPTION:Partido de 1a Andaluza Femenina Cadete, Grupo Unico
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Hoy hay partido: comprueba la hora real antes de salir (el evento esta puesto a las 12:00 por defecto).
+DESCRIPTION:Partido en unas horas.
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
